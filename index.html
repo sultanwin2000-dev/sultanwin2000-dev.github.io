@@ -133,7 +133,7 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
     <div class="btns">
       <a class="btn gold" href="tel:+966565093075">اتصل بي</a>
       <a class="btn line" href="https://wa.me/966565093075">واتساب</a>
-      <button class="btn line" id="cvbtn" type="button">تحميل السيرة PDF</button>
+      <a class="btn line" href="Sultan-Mohammed-CV.pdf" download="Sultan-Mohammed-CV.pdf">تحميل السيرة PDF</a>
     </div>
     <div class="chips">
       <div class="chip"><b>3</b><span>سنوات خبرة</span></div>
@@ -236,8 +236,7 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
   $('burger').onclick=om; $('mclose').onclick=cm;
   menu.addEventListener('click',function(e){if(e.target.tagName==='A')cm()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});
-  /* the print dialog offers «Save as PDF» on phones and computers */
-  $('cvbtn').onclick=function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});window.print()};
+    
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
