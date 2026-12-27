@@ -7,114 +7,122 @@
 <meta name="description" content="سلطان محمد، مشرف إداري ولوجستي: إشراف على المناديب، إدارة المستودعات، ومشروعا ميداني لمتابعة المناديب الميدانيين وسبيد لوجستيك (Speed Logistics) لإدارة شركات التوصيل.">
 <meta property="og:title" content="سلطان محمد | مشرف إداري ولوجستي">
 <meta property="og:description" content="السيرة الذاتية: الخبرات والمهارات والمشاريع.">
-<meta name="theme-color" content="#0f2547">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230f2547' stroke='%23d4af37' stroke-width='6'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23d4af37' font-family='Tahoma'%3Eس%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#070b12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23070b12' stroke='%2322d3ee' stroke-width='6'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%2322d3ee' font-family='Tahoma'%3Eس%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#0f2547; --navy2:#16325e; --gold:#d4af37; --gold2:#f0d878;
-  --bg:#f3f5f9; --card:#ffffff; --ink:#0f2547; --text:#26323f; --mute:#5d6b7c; --line:#e2e7ee;
-}
-@media (prefers-color-scheme: dark){
-  :root{--bg:#0a1730;--card:#112a52;--ink:#f1f4f9;--text:#d5dde8;--mute:#9db0c6;--line:#24416d}
-}
+:root{--bg:#070b12;--card:#0c1420;--line:#16384a;--cyan:#22d3ee;--ink:#fff;--text:#cfe3ea;--mute:#8badbc;--on:#04222a;--mono:Consolas,"Courier New",monospace;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Cairo,Tahoma,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.9;font-size:17px;padding-bottom:84px}
 a{color:inherit}
-.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
-.top{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(15,37,71,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,175,55,.35);padding-top:env(safe-area-inset-top,0px)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.top{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(7,11,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:19px}
-.logo{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:20px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:clamp(16px,4.4vw,19px);white-space:nowrap}
 .links{display:none;gap:26px}
-.links a{color:#fff;text-decoration:none;font-weight:600;font-size:16px}
-.links a:hover{color:var(--gold)}
-.burger{background:none;border:2px solid var(--gold);border-radius:8px;width:44px;height:44px;cursor:pointer;display:grid;place-items:center}
-.burger span,.burger span:before,.burger span:after{display:block;width:20px;height:2px;background:var(--gold);content:"";position:relative}
+.links a{color:var(--text);text-decoration:none;font-weight:600;font-size:16px}
+.links a:hover{color:var(--cyan)}
+.lang{margin-inline:auto 10px;background:none;border:1px solid var(--cyan);border-radius:4px;color:var(--cyan);font:700 15px Cairo,Tahoma,sans-serif;height:44px;min-width:44px;padding:0 12px;cursor:pointer}
+@media(min-width:860px){.lang{margin-inline:0}}
+.burger{background:none;border:1px solid var(--cyan);border-radius:4px;width:44px;height:44px;cursor:pointer;display:grid;place-items:center}
+.burger span,.burger span:before,.burger span:after{display:block;width:20px;height:2px;background:var(--cyan);content:"";position:relative}
 .burger span:before{position:absolute;top:-7px}.burger span:after{position:absolute;top:7px}
-.menu{position:fixed;inset:0;z-index:60;background:var(--navy);display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+.menu{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px}
 .menu.open{display:flex}
 .menu a{color:#fff;text-decoration:none;font-size:26px;font-weight:700}
-.menu a:hover{color:var(--gold)}
-.close{position:absolute;top:calc(18px + env(safe-area-inset-top,0px));left:20px;background:none;border:2px solid var(--gold);color:var(--gold);width:44px;height:44px;border-radius:50%;font-size:26px;cursor:pointer;line-height:1}
+.menu a:hover{color:var(--cyan)}
+.close{position:absolute;top:calc(18px + env(safe-area-inset-top,0px));left:20px;background:none;border:1px solid var(--cyan);color:var(--cyan);width:44px;height:44px;border-radius:4px;font-size:26px;cursor:pointer;line-height:1}
 @media(min-width:860px){.links{display:flex}.burger{display:none}}
-.hero{background:radial-gradient(circle at 80% 20%,rgba(212,175,55,.18),transparent 45%),linear-gradient(160deg,#0a1a38,var(--navy) 55%,var(--navy2));color:#fff;padding:140px 0 80px;position:relative;overflow:hidden;border-bottom:6px solid var(--gold)}
-.hero:after{content:"";position:absolute;inset:auto -10% -40% auto;width:70%;height:90%;border:3px solid rgba(212,175,55,.35);border-radius:50%}
-.mono{width:92px;height:92px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;font-size:44px;font-weight:800;color:var(--gold);margin-bottom:22px;background:rgba(212,175,55,.08)}
-.hero h1{font-size:clamp(46px,11vw,84px);font-weight:800;line-height:1.2;color:var(--gold)}
-.hero .role{font-size:clamp(20px,4.6vw,30px);font-weight:600;margin-top:6px}
-.hero .loc{margin-top:10px;color:var(--gold2);font-size:17px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;position:relative;z-index:1}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:10px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font-family:inherit}
-.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0f2547}
-.btn.line{background:transparent;color:var(--gold)}
+.hero{position:relative;overflow:hidden;padding:140px 0 70px;color:#fff;border-bottom:1px solid #155e6e;background:repeating-linear-gradient(90deg,transparent 0 63px,rgba(34,211,238,.06) 63px 64px),repeating-linear-gradient(0deg,transparent 0 63px,rgba(34,211,238,.04) 63px 64px),var(--bg)}
+#rain{position:fixed;inset:0;width:100%;height:100%;z-index:30;opacity:.2;pointer-events:none}
+#globe{position:absolute;inset-inline-end:4px;top:84px;width:170px;height:170px;pointer-events:none}
+.hero .wrap{position:relative}
+@media(min-width:860px){#globe{inset-inline-end:6%;top:50%;width:400px;height:400px;margin-top:-170px}}
+.motto>*{grid-area:1/1}.motto::before{content:attr(data-full);grid-area:1/1;visibility:hidden}
+.motto{display:inline-grid;max-width:calc(100% - 170px);border-inline-start:3px solid var(--cyan);padding-inline-start:14px;margin-bottom:22px;font-size:clamp(17px,4.4vw,22px);font-weight:700;color:var(--cyan);line-height:1.7}
+.hero h1{font-size:clamp(46px,11vw,84px);font-weight:800;line-height:1.2}
+[dir=ltr] .hero h1{font-size:clamp(40px,9vw,66px)}
+.hero .role{font-size:clamp(20px,4.6vw,30px);font-weight:600;color:var(--cyan);margin-top:6px}
+.hero .loc{margin-top:8px;color:var(--mute);font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;border-radius:4px;font-weight:700;font-size:17px;text-decoration:none;border:1px solid var(--cyan);cursor:pointer;font-family:inherit}
+.btn.gold{background:var(--cyan);color:var(--on)}
+.btn.line{background:rgba(7,11,18,.7);color:var(--cyan)}
 .btn:focus-visible,.burger:focus-visible,.close:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
-.chip{background:rgba(255,255,255,.08);border:1px solid rgba(212,175,55,.45);border-radius:14px;padding:8px 20px}
-.chip b{display:block;font-size:26px;color:var(--gold);line-height:1.4}
-.chip span{font-size:14px;color:#dfe6f1}
-section{padding:64px 0 6px}
-.title{display:inline-flex;align-items:center;gap:12px;background:var(--navy);color:#fff;border-radius:14px;padding:6px 26px 6px 12px;font-size:24px;font-weight:700;margin-bottom:28px;border:1px solid var(--gold)}
-.ico{width:40px;height:40px;border-radius:50%;background:linear-gradient(180deg,var(--gold2),var(--gold));display:grid;place-items:center;font-size:20px;flex:none}
-.card{background:var(--card);border:1.5px solid var(--gold);border-radius:16px;padding:22px 26px;box-shadow:0 8px 24px rgba(15,37,71,.10)}
-.goal{font-size:20px;color:var(--ink);font-weight:600}
-.job{margin-bottom:20px}
-.job h3{font-size:22px;color:var(--ink);line-height:1.5}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:36px;max-width:520px}
+.chip{background:rgba(12,20,32,.88);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.chip b{display:block;font:700 30px/1.4 var(--mono);color:var(--cyan)}
+.chip span{display:block;font-size:13px;line-height:1.6}
+section{padding:56px 0 0}
+.title{display:flex;align-items:center;gap:12px;color:#fff;font-size:22px;font-weight:700;margin-bottom:20px}
+.title:before{content:"//";font-family:var(--mono);color:var(--cyan);direction:ltr}
+.title:after{content:"";flex:1;height:1px;background:var(--line)}
+.ico{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.goal{font-size:19px;color:var(--ink);font-weight:600}
+#exp{display:grid;gap:14px}
+@media(min-width:700px){#exp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#exp .title{grid-column:1/-1;margin-bottom:6px}
+.job h3{font-size:22px;color:var(--cyan);line-height:1.5}
 .job .m{color:var(--mute);margin:2px 0 10px;font-size:16px}
-.badge{background:var(--gold);color:#0f2547;border-radius:6px;padding:0 12px;font-weight:700;font-size:14px;margin-inline-start:8px}
+.badge{border:1px solid var(--cyan);color:var(--cyan);border-radius:4px;padding:0 10px;font-weight:700;font-size:14px;margin-inline-start:8px;white-space:nowrap}
 ul.g{list-style:none}
-ul.g li{padding-right:20px;position:relative}
-ul.g li:before{content:"";position:absolute;right:0;top:15px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.sk{display:flex;align-items:center;gap:14px;background:var(--card);border:1.5px solid var(--gold);border-radius:14px;padding:14px 18px;font-weight:600;color:var(--ink)}
-.proj .tag{display:inline-block;background:var(--navy);color:var(--gold);border-radius:6px;padding:0 12px;font-size:14px;font-weight:700}
-.proj h3{font-size:20px;color:var(--ink);margin:6px 0 4px}
+ul.g li{padding-inline-start:20px;position:relative}
+ul.g li:before{content:"";position:absolute;inset-inline-start:0;top:13px;width:8px;height:8px;background:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sk{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-inline-start:3px solid var(--cyan);border-radius:8px;padding:14px 18px;font-weight:600;color:var(--ink)}
+.proj{display:flex;flex-direction:column;align-items:flex-start}
+.proj .tag{border:1px solid var(--cyan);color:var(--cyan);border-radius:4px;padding:0 10px;font-size:13px;font-weight:700}
+.proj h3{font-size:20px;color:var(--ink);margin:8px 0 4px}
+.proj p:last-of-type .btn{margin-top:6px}
 form{display:grid;gap:14px}
 label{font-weight:600;color:var(--ink);font-size:16px}
-input,textarea{width:100%;font:inherit;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--text);margin-top:4px}
-input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
-.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+input,textarea{width:100%;font:inherit;padding:12px 14px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--text);margin-top:4px}
+input:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:1px}
+.hp{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;clip-path:inset(50%)}
 .msg{min-height:28px;font-weight:700}
-.msg.ok{color:#168a4a}.msg.err{color:#c0392b}
-.phone{direction:ltr;unicode-bidi:isolate;font-weight:800;font-size:28px;color:var(--ink)}
-footer{margin-top:64px;background:var(--navy);color:#dfe6f1;padding:44px 0 30px;border-top:6px solid var(--gold)}
+.msg.ok{color:#4ade80}.msg.err{color:#ff8a80}
+.phone{direction:ltr;unicode-bidi:isolate;font:800 28px var(--mono);color:var(--cyan)}
+footer{margin-top:64px;background:var(--card);padding:40px 0 30px;border-top:1px solid var(--cyan)}
 footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
-footer a{color:var(--gold2);text-decoration:none;margin-left:16px}
-footer .tag2{font-size:19px;color:var(--gold);font-weight:700;margin-bottom:6px}
-footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
-.bar{position:fixed;bottom:0;right:0;left:0;z-index:40;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(15,37,71,.96);border-top:1px solid var(--gold)}
-.bar a{flex:1;text-align:center;padding:11px;border-radius:10px;font-weight:700;text-decoration:none;font-size:17px}
-.bar .c{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0f2547}
-.bar .w{border:2px solid var(--gold);color:var(--gold)}
+footer a{color:var(--cyan);text-decoration:none;margin-inline-end:16px}
+footer small{display:block;margin-top:26px;color:var(--mute);text-align:center}
+.bar{position:fixed;bottom:0;right:0;left:0;z-index:40;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(7,11,18,.96);border-top:1px solid var(--line)}
+.bar a{flex:1;text-align:center;padding:11px;border-radius:4px;font-weight:700;text-decoration:none;font-size:17px}
+.bar .c{background:var(--cyan);color:var(--on)}
+.bar .w{border:1px solid var(--cyan);color:var(--cyan)}
 @media(min-width:860px){.bar{display:none}body{padding-bottom:0}}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* «تحميل السيرة PDF» prints the page; this is how it looks on paper */
 @media print{
-  :root{--bg:#fff;--card:#fff;--ink:#0f2547;--text:#26323f;--mute:#5d6b7c}
+  .motto::before{visibility:visible}.motto span{display:none}
+  :root{--bg:#fff;--card:#fff;--line:#c9d6dd;--cyan:#0b6b7a;--ink:#0b1620;--text:#22313a;--mute:#51656f;color-scheme:light}
   body{font-size:13px;line-height:1.6;padding:0}
-  .top,.menu,.bar,.btns,#contact form,.burger{display:none!important}
-  .hero{padding:24px 0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .hero:after{display:none}
-  .rv{opacity:1;transform:none}
+  .top,.menu,.bar,.btns,.lang,#contact form,.burger,#globe,#rain{display:none!important}
+  .hero{padding:12px 0;background:#fff;color:var(--ink)}
+  .chip{background:#fff}
   section{padding:16px 0 0;break-inside:avoid}
-  .card{box-shadow:none}
-  .title{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:18px;margin-bottom:10px}
-  footer{margin-top:16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .title{color:var(--ink)}
+  footer,.chips,.proj .btn{display:none}
+  body{zoom:.68}
+  .hero h1,[dir=ltr] .hero h1{font-size:40px}
+  .title{margin-bottom:8px}.card{padding:10px 14px}.sk{padding:6px 12px}
+  .job,.proj,.sk,.card{break-inside:avoid}#projects{break-inside:auto}
 }
 </style>
 </head>
 <body>
+<canvas id="rain" aria-hidden="true"></canvas>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 126" aria-hidden="true" width="48" height="32" style="flex:none"><path d="M6 6H186V79L96 118 6 79Z" fill="none" stroke="#d4af37" stroke-width="5" stroke-linejoin="round"/><path fill="#F7F4F1" d="M80 44c-2-11-10-17-24-17-15 0-24 8-24 19 0 11 8 16 21 19l6 1c7 2 10 4 10 8 0 4-4 7-12 7-8 0-13-4-14-10H30c1 13 11 21 27 21 16 0 26-7 26-20 0-11-8-16-21-19l-6-1c-7-2-11-4-11-8 0-4 4-7 11-7 7 0 11 3 12 7Zm11 47V28h16l16 39 16-39h16v63h-13V51l-15 36h-8l-15-36v40Z"/></svg>سلطان محمد</a>
+    <a class="brand" href="#home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 126" aria-hidden="true" width="48" height="32" style="flex:none"><path d="M6 6H186V79L96 118 6 79Z" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linejoin="round"/><path fill="#F7F4F1" d="M80 44c-2-11-10-17-24-17-15 0-24 8-24 19 0 11 8 16 21 19l6 1c7 2 10 4 10 8 0 4-4 7-12 7-8 0-13-4-14-10H30c1 13 11 21 27 21 16 0 26-7 26-20 0-11-8-16-21-19l-6-1c-7-2-11-4-11-8 0-4 4-7 11-7 7 0 11 3 12 7Zm11 47V28h16l16 39 16-39h16v63h-13V51l-15 36h-8l-15-36v40Z"/></svg>سلطان محمد</a>
     <nav class="links" aria-label="التنقل">
       <a href="#goal">الهدف</a><a href="#exp">الخبرات</a><a href="#skills">المهارات</a><a href="#projects">المشاريع</a><a href="#contact">تواصل</a>
     </nav>
+    <button class="lang" id="lang" type="button">EN</button>
     <button class="burger" id="burger" aria-label="فتح القائمة"><span></span></button>
   </div>
 </header>
@@ -125,15 +133,18 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
 
 <main>
 <div class="hero" id="home">
+  
+  <canvas id="globe" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="mono">س</div>
+    <p class="motto">عندما تحقق هدفك، أحرق طريق العودة.</p>
     <h1>سلطان محمد</h1>
     <div class="role">مشرف إداري ولوجستي</div>
     <div class="loc">المملكة العربية السعودية</div>
     <div class="btns">
       <a class="btn gold" href="tel:+966565093075">اتصل بي</a>
       <a class="btn line" href="https://wa.me/966565093075">واتساب</a>
-      <button class="btn line" id="cvbtn" type="button">تحميل السيرة PDF</button>
+      <button class="btn line" id="cvar" type="button">تحميل السيرة بالعربية</button>
+      <button class="btn line" id="cven" type="button">تحميل السيرة بالإنجليزية</button>
     </div>
     <div class="chips">
       <div class="chip"><b>3</b><span>سنوات خبرة</span></div>
@@ -144,12 +155,12 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
 </div>
 
 <div class="wrap">
-<section id="goal" class="rv">
+<section id="goal">
   <div class="title"><span class="ico">🎯</span>الهدف الوظيفي</div>
   <div class="card"><p class="goal">أسعى لدور قيادي في الإشراف والعمليات، أجمع فيه بين خبرتي الميدانية في إدارة المناديب والمستودعات وقدرتي على بناء حلول رقمية تنظّم العمل، مثل تطبيقات متابعة المناديب ولوحات التحكم والتقارير، لرفع كفاءة الفريق ودقة البيانات وسرعة اتخاذ القرار.</p></div>
 </section>
 
-<section id="exp" class="rv">
+<section id="exp">
   <div class="title"><span class="ico">💼</span>الخبرات العملية</div>
   <div class="card job">
     <h3>مشرف مناديب</h3>
@@ -163,7 +174,7 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
   </div>
 </section>
 
-<section id="skills" class="rv">
+<section id="skills">
   <div class="title"><span class="ico">⚙️</span>المهارات</div>
   <div class="grid">
     <div class="sk"><span class="ico">💻</span>الحاسب الآلي</div>
@@ -174,14 +185,14 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
   </div>
 </section>
 
-<section id="features" class="rv">
+<section id="features">
   <div class="title"><span class="ico">⭐</span>مميزاتي</div>
   <div class="card"><ul class="g">
     <li>العمل ضمن فريق وتحمل المسؤولية.</li><li>الالتزام بالمواعيد وتحقيق الأهداف.</li><li>المرونة في التعامل وحل المشكلات.</li><li>الاهتمام بالتطوير واكتساب مهارات جديدة.</li>
   </ul></div>
 </section>
 
-<section id="projects" class="rv">
+<section id="projects">
   <div class="title"><span class="ico">🚀</span>المشاريع</div>
   <div class="grid">
     <div class="card proj"><span class="tag">يعمل الآن</span><h3>تطبيق ميداني للمناديب</h3><p>تطبيق جوال (Android) للمندوب الميداني: بدء الزيارة بسيلفي وموقع GPS، تصوير الرفوف والبلانوجرام بختم الوقت والمكان، التوافر والعروض والمرتجعات، ورفع الصور حتى بدون إنترنت.</p><p style="margin-top:10px"><a class="btn gold" href="https://maidani-demo.onrender.com/app/" target="_blank" rel="noopener">فتح التطبيق</a></p></div>
@@ -191,7 +202,7 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
   </div>
 </section>
 
-<section id="edu" class="rv">
+<section id="edu">
   <div class="title"><span class="ico">🎓</span>التعليم واللغات</div>
   <div class="grid">
     <div class="card"><small>المؤهل العلمي</small><br><b style="font-size:20px;color:var(--ink)">الثانوية العامة</b></div>
@@ -199,7 +210,7 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
   </div>
 </section>
 
-<section id="contact" class="rv">
+<section id="contact">
   <div class="title"><span class="ico">✉️</span>تواصل معي</div>
   <div class="card">
     <p style="margin-bottom:14px">الجوال: <a class="phone" href="tel:+966565093075">0565093075</a></p>
@@ -219,7 +230,7 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><div class="tag2">عندما تحقق هدفك، أحرق طريق العودة.</div>سلطان محمد، مشرف إداري ولوجستي<br>المملكة العربية السعودية</div>
+      <div>سلطان محمد، مشرف إداري ولوجستي<br>المملكة العربية السعودية</div>
       <div><a href="tel:+966565093075">0565093075</a><a href="https://wa.me/966565093075">واتساب</a><br><a href="#exp">الخبرات</a><a href="#skills">المهارات</a><a href="#contact">تواصل</a></div>
     </div>
     <small>© سلطان محمد</small>
@@ -237,22 +248,17 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
   menu.addEventListener('click',function(e){if(e.target.tagName==='A')cm()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});
   /* the print dialog offers «Save as PDF» on phones and computers */
-  $('cvbtn').onclick=function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});window.print()};
-  var els=document.querySelectorAll('.rv');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
-    els.forEach(function(el){io.observe(el)});
-  } else els.forEach(function(el){el.classList.add('in')});
+  
   $('form').addEventListener('submit',function(ev){
     ev.preventDefault();
     var msg=$('msg'),n=$('n').value.trim(),e=$('e').value.trim(),m=$('m').value.trim();
     function bad(t){msg.className='msg err';msg.textContent=t}
     if($('hp').value){return}
-    if(!n||!m){return bad('اكتب اسمك ورسالتك.')}
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){return bad('اكتب بريد إلكتروني صحيح.')}
+    if(!n||!m){return bad(t9('اكتب اسمك ورسالتك.'))}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){return bad(t9('اكتب بريد إلكتروني صحيح.'))}
     var t='السلام عليكم، أنا '+n+'\nبريدي: '+e+'\n'+m;
     window.open('https://wa.me/966565093075?text='+encodeURIComponent(t),'_blank','noopener');
-    msg.className='msg ok';msg.textContent='تم تجهيز رسالتك، أكمل الإرسال من واتساب.';
+    msg.className='msg ok';msg.textContent=t9('تم تجهيز رسالتك، أكمل الإرسال من واتساب.');
     $('form').reset();
   });
   /* The free hosting sleeps and needs up to a minute: wake it when the page opens, and hold a click until it answers. */
@@ -266,10 +272,86 @@ footer small{display:block;margin-top:26px;color:#9db0c6;text-align:center}
     a.setAttribute('aria-live','polite');
     a.addEventListener('click',function(ev){
       if(up)return;
-      ev.preventDefault();want=a.href;a.textContent='جاري تشغيل الموقع، يفتح تلقائيًا خلال دقيقة…';
+      ev.preventDefault();want=a.href;a.textContent=t9('جاري تشغيل الموقع، يفتح تلقائيًا خلال دقيقة…');
     });
   });
   addEventListener('pageshow',function(e){if(e.persisted)location.reload()});
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('globe'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function dot(a,b,r,o){x.fillStyle='rgba(165,243,252,'+o+')';x.beginPath();x.arc(a,b,r,0,7);x.fill()}
+  function draw(ms){
+    var S=c.clientWidth,d=window.devicePixelRatio||1,t=still?2:ms/1000;
+    if(c.width!==Math.round(S*d)){c.width=c.height=Math.round(S*d)}
+    x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,S,S);
+    var m=S/2,r=S*.3,i,N=260;
+    for(i=0;i<N;i++){var v=1-2*(i+.5)/N,w=Math.sqrt(1-v*v),a=i*2.4+t*.4,z=Math.sin(a)*w;dot(m+Math.cos(a)*w*r,m+v*r,S/190+.3,.2+.7*(z+1)/2)}
+    x.strokeStyle='rgba(34,211,238,.5)';x.beginPath();x.ellipse(m,m,r*1.55,r*.28,-.3,0,7);x.stroke();
+    var u=Math.cos(t*.9)*r*1.55,q=Math.sin(t*.9)*r*.28,co=Math.cos(-.3),si=Math.sin(-.3);
+    dot(m+u*co-q*si,m+u*si+q*co,S/60+1,1);
+    if(!still)requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+  if(still)addEventListener('resize',function(){requestAnimationFrame(draw)});
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('rain'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function R(n){var s=Math.sin(n*99.7)*43758.5;return s-Math.floor(s)}
+  function draw(ms){
+    var W=c.clientWidth,H=c.clientHeight,t=still?2:ms/1000;
+    if(c.width!==W||c.height!==H){c.width=W;c.height=H}
+    x.clearRect(0,0,W,H);x.font='13px monospace';
+    for(var i=0;i<W/22;i++){var y=(t*(30+R(i)*50)+R(i+3)*900)%(H+130);
+      for(var k=0;k<8;k++){x.fillStyle='rgba(34,211,238,'+(1-k*.12)+')';x.fillText(R(i*31+k+Math.floor(t*3))>.5?'1':'0',i*22+6,y-k*16)}}
+    if(!still)requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+  if(still)addEventListener('resize',function(){requestAnimationFrame(draw)});
+})();
+</script>
+<script>
+/* Arabic is the source text; English swaps each text node through this table. */
+var EN={"سلطان محمد": "Sultan Mohammed", "الهدف": "Objective", "الخبرات": "Experience", "المهارات": "Skills", "المشاريع": "Projects", "تواصل": "Contact", "الرئيسية": "Home", "الهدف الوظيفي": "Career Objective", "مميزاتي": "Strengths", "س": "S", "مشرف إداري ولوجستي": "Administrative & Logistics Supervisor", "المملكة العربية السعودية": "Saudi Arabia", "اتصل بي": "Call me", "واتساب": "WhatsApp", "تحميل السيرة بالعربية": "CV in Arabic (PDF)", "تحميل السيرة بالإنجليزية": "CV in English (PDF)", "سنوات خبرة": "Years of experience", "منصات توصيل أشرفت عليها": "Delivery platforms supervised", "مهارات أساسية": "Core skills", "أسعى لدور قيادي في الإشراف والعمليات، أجمع فيه بين خبرتي الميدانية في إدارة المناديب والمستودعات وقدرتي على بناء حلول رقمية تنظّم العمل، مثل تطبيقات متابعة المناديب ولوحات التحكم والتقارير، لرفع كفاءة الفريق ودقة البيانات وسرعة اتخاذ القرار.": "Seeking a leadership role in supervision and operations that combines my field experience managing couriers and warehouses with my ability to build digital tools that organise work, such as courier tracking apps, dashboards and reports, to improve team efficiency, data accuracy and decision speed.", "الخبرات العملية": "Work Experience", "مشرف مناديب": "Couriers Supervisor", "شركة فيري (لوجستية)": "Ferry Company (Logistics)", "سنتان": "2 years", "الإشراف على مناديب التوصيل ومتابعة أدائهم.": "Supervised delivery couriers and monitored their performance.", "الإشراف على التعامل مع شركات التوصيل: هنقرستيشن، جاهز، كيتا.": "Oversaw dealings with delivery companies: HungerStation, Jahez, Keeta.", "أمين مستودع": "Warehouse Keeper", "شركة الحاجة الدولية لإدارة المشاريع": "Al Hajah International Project Management", "سنة": "1 year", "إدارة مستودع الدبابات والصيانة والمقر بالكامل.": "Fully managed the motorcycle, maintenance and headquarters warehouse.", "الحاسب الآلي": "Computer skills", "إكسل (مستوى جيد)": "Excel (good level)", "أدوات الذكاء الاصطناعي": "AI tools", "الإشراف على الفرق": "Team supervision", "إدارة المستودعات والمخزون": "Warehouse & inventory management", "العمل ضمن فريق وتحمل المسؤولية.": "Teamwork and taking responsibility.", "الالتزام بالمواعيد وتحقيق الأهداف.": "Punctual and goal driven.", "المرونة في التعامل وحل المشكلات.": "Flexible and good at solving problems.", "الاهتمام بالتطوير واكتساب مهارات جديدة.": "Keen to grow and learn new skills.", "يعمل الآن": "Live", "تطبيق ميداني للمناديب": "Maidani field app for reps", "تطبيق جوال (Android) للمندوب الميداني: بدء الزيارة بسيلفي وموقع GPS، تصوير الرفوف والبلانوجرام بختم الوقت والمكان، التوافر والعروض والمرتجعات، ورفع الصور حتى بدون إنترنت.": "Android app for field reps: start a visit with a selfie and GPS location, photograph shelves and planograms with time and place stamps, record availability, offers and returns, and queue photo uploads even when offline.", "فتح التطبيق": "Open the app", "لوحة تحكم المشرف": "Supervisor dashboard", "موقع المشرف لنظام ميداني: التتبع المباشر للمناديب أثناء الزيارات، مراجعة كل قسم بالموافقة أو إعادة التصوير، الإشعارات، خطوط السير وأيام العروض، وتقارير Excel لمندوب واحد أو للكل.": "The supervisor website for Maidani: live tracking during visits, approve or request a retake for each section, notifications, routes and promotion days, and Excel reports for one rep or all.", "فتح لوحة المشرف": "Open dashboard", "سبيد لوجستيك: منصة إدارة شركات التوصيل": "Speed Logistics: delivery company management", "منصة لمكتب شركة التوصيل: المالك والمدير وموظفو المكتب والمناديب، كلٌّ بصلاحياته. طلبات كل مندوب من هنقرستيشن وجاهز وكيتا ومرسول باستيراد Excel، تقارير يومية وشهرية، العقود وتنبيه انتهائها، سجل العمليات، وشاشة خاصة للمندوب. فيها دخول تجريبي للتجربة.": "A platform for a delivery company office: owner, manager, office staff and couriers, each with their own permissions. Excel import of each courier's HungerStation, Jahez, Keeta and Mrsool orders, daily and monthly reports, contract expiry alerts, an activity log and a courier screen. Demo login available.", "فتح المنصة": "Open platform", "قيد التطوير": "In development", "فريق وكلاء ذكاء اصطناعي": "AI agents team", "وكلاء أذكياء للمحاسبة والبرمجة والتسويق والتعليم.": "AI agents for accounting, programming, marketing and teaching.", "التعليم واللغات": "Education & Languages", "المؤهل العلمي": "Education", "الثانوية العامة": "High school diploma", "اللغات": "Languages", "العربية": "Arabic", "تواصل معي": "Get in touch", "الجوال:": "Mobile:", "الاسم": "Name", "البريد الإلكتروني": "Email", "الرسالة": "Message", "إرسال عبر واتساب": "Send via WhatsApp", "عندما تحقق هدفك، أحرق طريق العودة.": "When you reach your goal, burn the way back.", "سلطان محمد، مشرف إداري ولوجستي": "Sultan Mohammed, Administrative & Logistics Supervisor", "© سلطان محمد": "© Sultan Mohammed", "اتصال": "Call", "سلطان محمد | مشرف إداري ولوجستي": "Sultan Mohammed | Administrative & Logistics Supervisor", "التنقل": "Navigation", "القائمة": "Menu", "فتح القائمة": "Open menu", "إغلاق": "Close", "اكتب اسمك ورسالتك.": "Enter your name and message.", "اكتب بريد إلكتروني صحيح.": "Enter a valid email address.", "تم تجهيز رسالتك، أكمل الإرسال من واتساب.": "Your message is ready, finish sending it in WhatsApp.", "جاري تشغيل الموقع، يفتح تلقائيًا خلال دقيقة…": "Starting the site, it opens automatically within a minute…"},isEn=false;
+function t9(a){return isEn&&EN[a]||a}
+(function(){
+  var nodes=[],attrs=[],w=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT),n;
+  while(n=w.nextNode()){var k=n.nodeValue.replace(/\s+/g,' ').trim();if(EN[k]&&!/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))nodes.push([n,n.nodeValue,k])}
+  document.querySelectorAll('[aria-label]').forEach(function(e){var k=e.getAttribute('aria-label');if(EN[k])attrs.push([e,k])});
+  var btn=document.getElementById('lang');
+  function set(v){
+    isEn=v;
+    document.documentElement.lang=v?'en':'ar';document.documentElement.dir=v?'ltr':'rtl';
+    nodes.forEach(function(x){x[0].nodeValue=v?x[1].replace(x[1].trim(),function(){return EN[x[2]]}):x[1]});
+    attrs.forEach(function(x){x[0].setAttribute('aria-label',v?EN[x[1]]:x[1])});
+    btn.textContent=v?'ع':'EN';btn.setAttribute('aria-label',v?'العربية':'English');
+    document.getElementById('msg').textContent='';
+    try{localStorage.setItem('lang',v?'en':'ar')}catch(e){}
+  }
+  btn.onclick=function(){set(!isEn)};
+  /* the PDF is the page printed in the chosen language; the page stays in it, the header button switches back */
+  document.getElementById('cvar').onclick=function(){set(false);window.print()};
+  document.getElementById('cven').onclick=function(){set(true);window.print()};
+  var saved;try{saved=localStorage.getItem('lang')}catch(e){}
+  set(saved==='en');
+})();
+</script>
+<script>
+/* motto typed letter by letter; the hidden ::before copy reserves its space and is what gets printed */
+(function(){
+  var p=document.querySelector('.motto'),sr=document.createElement('span'),out=document.createElement('span'),n=0;
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  sr.className='hp';out.setAttribute('aria-hidden','true');p.textContent='';p.appendChild(sr);p.appendChild(out);
+  function tick(){
+    var full=t9('عندما تحقق هدفك، أحرق طريق العودة.');
+    if(p.getAttribute('data-full')!==full){p.setAttribute('data-full',full);sr.textContent=full;n=0}
+    n=(n+1)%(full.length+40);
+    out.textContent=still?full:full.slice(0,n)+(n<full.length||n%10<5?'|':'');
+  }
+  tick();setInterval(tick,90);
 })();
 </script>
 </body>
